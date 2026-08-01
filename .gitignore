@@ -1,0 +1,14 @@
+# macOS metadata
+.DS_Store
+**/.DS_Store
+
+# Obsidian local session state
+notes/.obsidian/workspace.json
+notes/.obsidian/workspace-mobile.json
+notes/.obsidian/cache/
+notes/.trash/
+
+# Temporary files
+*.tmp
+*.swp
+*~
